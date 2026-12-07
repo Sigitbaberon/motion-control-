@@ -1,0 +1,6 @@
+node_modules/
+dist/
+data/
+uploads/
+hasil_output/
+.env

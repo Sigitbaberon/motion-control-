@@ -1,0 +1,1 @@
+{"compilerOptions":{"declaration":false,"esModuleInterop":true,"forceConsistentCasingInFileNames":true,"lib":["ES2024"],"module":"NodeNext","moduleResolution":"NodeNext","noUnusedLocals":false,"noUnusedParameters":false,"outDir":"dist","resolveJsonModule":true,"rootDir":"src","skipLibCheck":true,"sourceMap":true,"strict":true,"target":"ES2024"},"include":["src"]}
